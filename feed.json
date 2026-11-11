@@ -5,7 +5,7 @@
     "home_page_url": "https://user75-cmh.github.io/gh-pages",
     "feed_url": "https://user75-cmh.github.io/gh-pages/feed.json",
     "user_comment": "",
-    "icon": "https://user75-cmh.github.io/gh-pages/media/website/logo_cata_color_fons_transparent_100px.png",
+    "icon": "https://user75-cmh.github.io/gh-pages/media/website/foto-perfil-petita.jpeg",
     "author": {
         "name": "Gerard Barrabés"
     },
@@ -26,25 +26,28 @@
             "id": "https://user75-cmh.github.io/gh-pages/jo-mateix/",
             "url": "https://user75-cmh.github.io/gh-pages/jo-mateix/",
             "title": "JO MATEIX",
+            "summary": "Experiència professional Ajudant de fusteria · Fustes Kaiema Abril 2026 – actualment Desenvolupament del producte, emmagatzematge de fusteria i moble, mecanitzat de fusteria i derivats, instal·lació d'elements de fusta. Fuster emprenedor Octubre 2023 – desembre 2025 Fabricació i instal·lació d'elements de fusteria. Operari de fusteria&hellip;",
+            "content_html": "<h2>Experiència professional</h2>\n<p><strong>Ajudant de fusteria</strong> · <em>Fustes Kaiema</em> Abril 2026 – actualment Desenvolupament del producte, emmagatzematge de fusteria i moble, mecanitzat de fusteria i derivats, instal·lació d'elements de fusta.</p>\n<p><strong>Fuster emprenedor</strong> Octubre 2023 – desembre 2025 Fabricació i instal·lació d'elements de fusteria.</p>\n<p><strong>Operari de fusteria</strong> · <em>Menuiserie Decal (França)</em> Desembre 2021 – setembre 2023 Fabricació de mobles i mecanitzat d'elements estructurals de fusteria, instal·lació de mobiliari i elements estructurals de fusteria.</p>\n<p><strong>Operari de fusteria</strong> · <em>Decofusta Martínez</em> Abril 2019 – novembre 2021 Fabricació i instal·lació de mobiliari.</p>\n<hr>\n<h2>Educació i formació</h2>\n<p><strong>Màster de Ciutadania i Drets Humans: Ètica i Política</strong> Universitat de Barcelona Setembre 2019 – juny 2021</p>\n<p><strong>Grau de Filosofia</strong> Universitat de Barcelona Setembre 2011 – juny 2015</p>\n<p><strong>Grau mitjà d'Instal·lació i moblament</strong> Institut Escola del Treball de Barcelona Setembre 2011 – juny 2015</p>\n<hr>\n<h2>Idiomes</h2>\n<ul>\n<li><strong>Llengües maternes:</strong> Català, Castellà</li>\n<li><strong>Altres idiomes:</strong> Francès (B2), Anglès (B2)</li>\n</ul>\n<hr>\n<h2>Competències professionals</h2>\n<p>Em considero resolutiu, metòdic i constant, amb capacitat d'anàlisi i de reflexió. Estic acostumat als entorns dinàmics, al treball en equip i a promoure la iniciativa responsable.</p>\n<p>Apassionat pel treball manual i la creativitat, he desenvolupat principalment una activitat laboral en el sector de la fusteria, combinada amb experiències de caràcter més humanístic.</p>\n<hr>\n<h2>Altres competències</h2>\n<ul>\n<li><strong>Coneixements informàtics:</strong> Windows, Mac i Linux, Microsoft Office, AutoCAD, SketchUp</li>\n<li><strong>Permís de conduir:</strong> B</li>\n</ul>",
             "author": {
                 "name": "Gerard Barrabés"
             },
             "tags": [
             ],
             "date_published": "2026-11-06T10:07:43+01:00",
-            "date_modified": "2026-11-06T10:07:43+01:00"
+            "date_modified": "2026-11-11T17:06:43+01:00"
         },
         {
             "id": "https://user75-cmh.github.io/gh-pages/inici/",
             "url": "https://user75-cmh.github.io/gh-pages/inici/",
             "title": "INICI",
+            "content_html": "<p><img loading=\"lazy\" src=\"https://educaciodigital.cat/iesguillemcata/moodle/pluginfile.php/1/core_admin/logocompact/300x300/1793781459/logo_cata_color_fons_transparent_100px.png\" alt=\"insguillemcata\" data-is-external-image=\"true\"></p>",
             "author": {
                 "name": "Gerard Barrabés"
             },
             "tags": [
             ],
             "date_published": "2026-11-06T09:59:43+01:00",
-            "date_modified": "2026-11-06T10:07:51+01:00"
+            "date_modified": "2026-11-09T09:36:41+01:00"
         }
     ]
 }
