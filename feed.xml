@@ -3,12 +3,45 @@
     <title>Portafoli personal</title>
     <link href="https://user75-cmh.github.io/gh-pages/feed.xml" rel="self" />
     <link href="https://user75-cmh.github.io/gh-pages" />
-    <updated>2026-11-11T17:06:43+01:00</updated>
+    <updated>2026-11-27T08:40:24+01:00</updated>
     <author>
         <name>Gerard Barrabés</name>
     </author>
     <id>https://user75-cmh.github.io/gh-pages</id>
 
+    <entry>
+        <title>JO MATEIX</title>
+        <author>
+            <name>Gerard Barrabés</name>
+        </author>
+        <link href="https://user75-cmh.github.io/gh-pages/jo-mateix-2/"/>
+        <id>https://user75-cmh.github.io/gh-pages/jo-mateix-2/</id>
+
+        <updated>2026-11-27T08:40:24+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Una mica d'història Sempre m'ha atret entendre el món, però també fer-hi coses amb les mans. Per això el meu camí no ha estat gaire lineal. Vaig estudiar Filosofia a la Universitat de Barcelona i després el Màster de Ciutadania i Drets Humans: Ètica i&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h3 dir="ltr" aria-level="4">Una mica d'història</h3>
+<p dir="ltr">Sempre m'ha atret entendre el món, però també fer-hi coses amb les mans. Per això el meu camí no ha estat gaire lineal. Vaig estudiar Filosofia a la Universitat de Barcelona i després el Màster de Ciutadania i Drets Humans: Ètica i Política, una etapa que em va ensenyar a pensar amb criteri, a qüestionar-me les coses i a posar les persones al centre.</p>
+<p dir="ltr">El 2019 vaig fer el pas cap a l'ofici de la fusta. Vaig començar com a ajudant de fusteria a Fustes Kaiema i, al mateix temps, vaig cursar el Grau Mitjà d'Instal·lació i Moblament a l'Escola del Treball de Barcelona. Després em vaig atrevir a emprendre pel meu compte com a fuster, fabricant i instal·lant elements de fusteria. Més tard vaig treballar dos anys a França, a Menuiserie Decal, on vaig perfeccionar l'ofici. Ara visc a Manresa, i des de l'abril del 2026 treballo a Decofusta Martínez fabricant i instal·lant mobiliari.</p>
+<h3 dir="ltr" aria-level="4">Com sóc</h3>
+<p dir="ltr">Em considero una persona resolutiva, metòdica i constant. M'agrada analitzar les situacions abans d'actuar, però també sé arremangar-me i posar-m'hi. Em moc bé en entorns dinàmics, valoro el treball en equip i prefereixo la iniciativa responsable a esperar que algú altre faci el primer pas.</p>
+<p dir="ltr">El test de personalitat de 16Personalities em defineix com a <strong>ENFJ, el Protagonista</strong>, i he de reconèixer que m'hi veig força reflectit. Aquest perfil es caracteritza per l'empatia, l'idealisme i les ganes de tenir un impacte positiu en les persones i en l'entorn. Em reconec en la necessitat de fer les coses ben fetes i d'actuar amb honestedat, en la sensibilitat per llegir com se senten els altres i en el fet de buscar sempre punts en comú, fins i tot quan no estic d'acord amb algú. Sé també que el meu costat més implicat pot portar-me a voler ajudar massa, i intento recordar que cadascú té el seu ritme.</p>
+<p dir="ltr">Crec que la combinació d'una formació humanística i d'un ofici manual em fa una persona que pensa abans de fer, però que no es queda només en les idees.</p>
+<h3 dir="ltr" aria-level="4">Les meves aficions</h3>
+<ul dir="ltr">
+<li><strong>El treball manual i la creativitat:</strong> dissenyar i construir objectes amb fusta, també fora de la feina, és per a mi una afició tant com un ofici. Dibuixar projectes amb Sketchup i Autocad forma part del plaer.</li>
+<li><strong>La lectura i el pensament:</strong> la filosofia, l'ètica i la política segueixen sent una part de mi. M'agrada llegir i debatre amb persones que pensem diferent de mi.</li>
+<li><strong>Els idiomes i viatjar: </strong>he viscut a diferents territoris i m'agrada mantenir i millorar les llengües que he après. </li>
+<li><strong>La natura i el territori:</strong> tot i viure en un entorn urbà, em sento part de la naturalesa i disfruto d'activitats de muntanya. </li>
+</ul>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>PER QUÈ LA FUSTA?</title>
         <author>
@@ -22,7 +55,7 @@
         <content></content>
     </entry>
     <entry>
-        <title>JO MATEIX</title>
+        <title>CV</title>
         <author>
             <name>Gerard Barrabés</name>
         </author>
